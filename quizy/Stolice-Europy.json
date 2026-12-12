@@ -1,0 +1,33 @@
+{
+    "id": "Stolice-Europy",
+    "tytul": "Stolice Europy",
+    "kategoria": "Geografia",
+    "opis": "Quiz o stolicach państw europejskich. Sprawdź swoją wiedzę i zobacz, ile stolic potrafisz poprawnie wskazać!",
+    "Pytania" : [
+        {
+            "tresc": "Jaka jest stolica Francji?",
+            "odpowiedzi": ["Berlin", "Madryt", "Paryż", "Rzym"],
+            "poprawna": 2
+        },
+        {
+            "tresc": "Jaka jest stolica Niemiec?",
+            "odpowiedzi": ["Berlin", "Wiedeń", "Bruksela", "Warszawa"],
+            "poprawna": 0
+        },
+        {
+            "tresc": "Jaka jest stolica Włoch?",
+            "odpowiedzi": ["Rzym", "Lizbona", "Ateny", "Helsinki"],
+            "poprawna": 0
+        },
+        {
+            "tresc": "Jaka jest stolica Hiszpanii?",
+            "odpowiedzi": ["Madryt", "Barcelona", "Sevilla", "Walencja"],
+            "poprawna": 0
+        },
+        {
+            "tresc": "Jaka jest stolica Polski?",
+            "odpowiedzi": ["Kraków", "Warszawa", "Gdańsk", "Wrocław"],
+            "poprawna": 1
+        }
+    ]
+}

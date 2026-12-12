@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pl">
+<head>
+    <meta charset="UTF-8">
+    <menu name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizPol</title>
+    <link rel="stylesheet" href="styles/style.css">
+</head>
+<body>
+    <main>
+        <form id="formularz-tworzenie-quizu" class="formularz">
+            <div class="formularz-pole">
+                <label for="tytul">Tytuł quizu</label>
+                <input type="text" id="tytul" name="tytul" required>
+            </div>
+
+            <div class="formularz-pole">
+                <label for="opis">Opis quizu</label>
+                <textarea id="opis" name="opis" required></textarea>
+            </div>
+
+            <div class="formularz-pole">
+                <label for="kategoria">Kategoria</label>
+                <select id="kategoria" name="kategoria" required>
+                    <option value="">Wybierz kategorię</option>
+                    <option value="geografia">Geografia</option>
+                    <option value="historia">Historia</option>
+                    <option value="inne">Inne</option>
+                </select>
+            </div>
+            <h2>Pytania</h2>
+            <div id="kontener-pytan">
+            <!-- Tutaj bedziemy generowac formularz przez js --->
+            </div>
+
+            <div class="formularz-akcje">
+                <button type="button" id="dodaj-pytanie" class="przycisk">Dodaj pytanie</button>
+                <button type="submit" class="przycisk">Utwórz quiz</button>
+            </div>
+        </form>
+        <div id="formularz-status" class="formularz-komunikat"></div>
+    </main>
+
+    <script src="scripts/formularz.js"></script>
+</body>
+</html>
