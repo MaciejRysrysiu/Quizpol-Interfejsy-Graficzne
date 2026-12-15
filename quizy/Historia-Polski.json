@@ -1,0 +1,29 @@
+{
+    "id": "Historia-Polski",
+    "tytul": "Historia Polski — Ważne Daty",
+    "kategoria": "Historia",
+    "kategorie": ["Historia", "Polska", "Daty"],
+    "opis": "Sprawdź swoją znajomość kluczowych wydarzeń z dziejów Polski — od chrztu aż po współczesność.",
+    "Pytania": [
+        {
+            "tresc": "W którym roku odbył się chrzest Polski?",
+            "odpowiedzi": ["966", "1000", "1025", "1410"],
+            "poprawna": 0
+        },
+        {
+            "tresc": "Kto został koronowany na pierwszego króla Polski w 1025 roku?",
+            "odpowiedzi": ["Mieszko I", "Bolesław Chrobry", "Kazimierz Wielki", "Władysław Łokietek"],
+            "poprawna": 1
+        },
+        {
+            "tresc": "W którym roku miała miejsce bitwa pod Grunwaldem?",
+            "odpowiedzi": ["1385", "1410", "1569", "1683"],
+            "poprawna": 1
+        },
+        {
+            "tresc": "Kiedy uchwalono Konstytucję 3 maja?",
+            "odpowiedzi": ["1772", "1791", "1795", "1830"],
+            "poprawna": 1
+        }
+    ]
+}

@@ -1,0 +1,34 @@
+{
+    "id": "Podstawy-Webdev",
+    "tytul": "Podstawy HTML, CSS i JS",
+    "kategoria": "Informatyka",
+    "kategorie": ["Informatyka", "HTML", "CSS"],
+    "opis": "Krótki sprawdzian wiedzy o tworzeniu interfejsów graficznych i stron internetowych.",
+    "Pytania": [
+        {
+            "tresc": "Który znacznik HTML służy do utworzenia hiperłącza?",
+            "odpowiedzi": ["<link>", "<a>", "<href>", "<url>"],
+            "poprawna": 1
+        },
+        {
+            "tresc": "Która właściwość CSS odpowiada za zaokrąglenie rogów elementu?",
+            "odpowiedzi": ["corner-radius", "border-style", "border-radius", "box-round"],
+            "poprawna": 2
+        },
+        {
+            "tresc": "Jaką metodą w JavaScript najczęściej pobieramy element po jego atrybucie id?",
+            "odpowiedzi": ["document.getElementById()", "document.getById()", "window.findId()", "document.selectId()"],
+            "poprawna": 0
+        },
+        {
+            "tresc": "Co oznacza skrót JSON?",
+            "odpowiedzi": [
+                "Java Standard Output Notation",
+                "JavaScript Object Notation",
+                "Joined System Object Network",
+                "JavaScript Online Nodes"
+            ],
+            "poprawna": 1
+        }
+    ]
+}

@@ -2,20 +2,34 @@
 <html lang="pl">
 <head>
     <meta charset="UTF-8">
-    <menu name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>QuizPol</title>
-    <link rel="stylesheet" href="styles/style.css">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>QuizPol — Strona główna</title>
+    <link rel="stylesheet" href="styles/style.css?v=3">
 </head>
 <body>
-    <header class="naglowek">
-        <h1>Stwórz quiz</h1>
-        <a href="tworzenie-quiz.html">Utwórz Quiz</a>
-    </header>
+    <div id="app-header"></div>
 
-    <main>
-        <section id="lista-quizow">
+    <main class="page-main">
+        <div id="status-banner" class="info-banner" style="display:none;"></div>
 
+        <div class="list-toolbar">
+            <div class="list-toolbar-left">
+                <span id="quiz-count" class="quiz-count-badge">Ładowanie quizów...</span>
+                <button type="button" id="active-category-chip" class="active-filter-chip" style="display:none;"></button>
+            </div>
+            <div class="list-toolbar-right">
+                <a href="tworzenie-quiz.html" class="btn btn-primary">+ Utwórz quiz</a>
+            </div>
+        </div>
+
+        <section id="lista-quizow" class="quiz-list" aria-live="polite">
+            <div class="empty-state">
+                <p>Wczytywanie dostępnych quizów...</p>
+            </div>
         </section>
     </main>
+
+    <script src="scripts/shared.js?v=3"></script>
+    <script src="scripts/index.js?v=3"></script>
 </body>
 </html>

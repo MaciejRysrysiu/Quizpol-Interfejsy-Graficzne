@@ -1,0 +1,22 @@
+{
+    "id": "Stolice-swiata",
+    "tytul": "Stolice świata",
+    "kategoria": "Geografia",
+    "opis": "Sprawdź jak dobrze znasz stolice świata",
+    "Pytania": [
+        {
+            "tresc": "Jakie miasto jest stolicą Japonii",
+            "odpowiedzi": [
+                "Tokio",
+                "Kioto",
+                "Osaka",
+                "Pekin"
+            ],
+            "poprawna": 0
+        }
+    ],
+    "kategorie": [
+        "Geografia",
+        "Świat"
+    ]
+}
